@@ -1,0 +1,165 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  flex: 1;
+  background: linear-gradient(135deg, #0d6efd, #003ea8);
+  color: white;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+.brand {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.left-content h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.left-content p {
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.info-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.info-box:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.info-box h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.info-box p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  flex: 1;
+  background: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* ROLE BUTTONS */
+.role-buttons {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.role-buttons button {
+  flex: 1;
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #e9ecef;
+  cursor: pointer;
+}
+
+.role-buttons .active {
+  background: #0d6efd;
+  color: white;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #0d6efd;
+}
+
+/* BUTTON */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #0b5ed7;
+}
+
+/* FORGOT */
+.forgot {
+  text-align: right;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.forgot a {
+  text-decoration: none;
+  color: #0d6efd;
+}
+
+.forgot a:hover {
+  text-decoration: underline;
+}
+
+/* TOGGLE TEXT */
+.toggle-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.toggle-text span {
+  color: #0d6efd;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.toggle-text span:hover {
+  color: #0a58ca;
+}
+
